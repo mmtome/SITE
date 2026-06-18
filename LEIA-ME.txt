@@ -1,0 +1,25 @@
+EXP — Site (versão 1)
+=====================
+
+Conteúdo da pasta:
+- "EXP Site.dc.html"  -> o site (estrutura, estilos e lógica)
+- support.js          -> runtime necessário para o arquivo .dc.html funcionar
+- fonts/              -> tipografia TT Fors (Regular, Medium, Bold, Black)
+- assets/             -> logos EXP (branca e roxa)
+
+Como editar no VS Code:
+1. Abra a pasta inteira no VS Code (File > Open Folder).
+2. Edite o arquivo "EXP Site.dc.html":
+   - O HTML/markup fica entre as tags <x-dc> ... </x-dc>.
+   - A lógica (JavaScript) fica no <script data-dc-script> no final do arquivo.
+   - Os estilos são inline (atributo style="...") em cada elemento.
+3. Para visualizar, abra "EXP Site.dc.html" no navegador (recomendado usar a
+   extensão "Live Server" do VS Code, pois o arquivo carrega fontes e logos).
+
+Cores da marca:
+- Laranja      #d0752e
+- Roxo claro   #422e76
+- Roxo escuro  #271542 (fundo principal)
+
+Vídeos do hero/showreel: embeds do Vimeo (IDs 1201442368 e 1201451489).
+Troque os IDs nas tags <iframe> se quiser usar outros vídeos.
